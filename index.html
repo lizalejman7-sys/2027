@@ -133,12 +133,12 @@ figure{margin:30px 0}
 figcaption{font-size:13.5px;color:var(--muted);margin-top:10px}
 .path svg{width:100%;height:auto;display:block}
 
-.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:28px 0;align-items:start}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:16px;margin:28px 0;align-items:start}
 .pics figure{margin:0}
 .pics img,.chat img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
 .pics .tag{display:inline-block;font-size:13px;font-weight:500;background:var(--blueSoft);color:var(--ink);padding:3px 10px;border-radius:20px;margin-bottom:8px}
 .chat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0;align-items:start}
-@media(max-width:560px){.chat{grid-template-columns:1fr}}
+@media(max-width:560px){.chat,.pics{gap:10px}}
 .todo{border:1px dashed var(--taupe);border-radius:6px;padding:14px 18px;color:var(--taupe);font-size:15px;margin:20px 0}
 .todo b{font-weight:600}
 
