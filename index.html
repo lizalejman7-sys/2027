@@ -142,7 +142,9 @@ figcaption{font-size:13.5px;color:var(--muted);margin-top:10px}
 .todo{border:1px dashed var(--taupe);border-radius:6px;padding:14px 18px;color:var(--taupe);font-size:15px;margin:20px 0}
 .todo b{font-weight:600}
 
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:24px 0}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}
+.swipe-hint{display:none;font-size:14px;color:var(--muted);margin:6px 0 0}
+@media(max-width:720px){.cases{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px;-webkit-overflow-scrolling:touch}.cases .case{flex:0 0 78%;scroll-snap-align:start}.swipe-hint{display:block}}
 .case{border:1px solid var(--line);border-radius:6px;padding:20px}
 .case .serif{font-size:24px;line-height:1.1;margin:0 0 10px}
 .case p{font-size:15px;color:var(--muted);margin:0}
@@ -569,6 +571,7 @@ body.side #sidebtn{right:26px}
   <h2>«А если у меня другая ниша?»</h2>
   
   <p>Ниши разные, а логика одна:</p>
+  <p class="swipe-hint">листайте вбок →</p>
 </div>
 <div class="wide"><div class="cases">
   <div class="case"><p class="serif"><span data-f="blue" style="color:#4a76a3">Ульяна, СММ-специалист</span></p><p>25 продаж 1-ого обучения по СММ с 0</p><div style="display:grid;gap:10px;margin-top:14px"><img src="img/case-ulyana-profile.jpg" alt="Профиль Ульяны" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)"><img src="img/case-ulyana-msg2.jpg" alt="Сообщение Ульяны: 25 человек итог" style="width:100%;height:auto;display:block"></div></div>
