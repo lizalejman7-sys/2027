@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light" data-viewer-font="system" style="color-scheme: light;"><head>
+<meta charset="utf-8">
+<style>artifact-sync,artifact-local{display:contents}</style><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Как продавать через небольшой блог в 2027: разбор на примере ученицы, $3.200 за 1 месяц на 1600 подписчиках.">
+<meta property="og:title" content="Money с блога в 2027: как продавать по-новому без большой аудитории">
+<title>Money с блога в 2027</title>
+<link rel="stylesheet" href="fonts/inter.css">
+<style>
+/* VOICE: тёплый, личный, спокойный — разговор эксперта с экспертом, без инфоцыганского крика.
+   IDEA: печатный журнальный лонгрид / женский editorial-буклет, который удобно скачать и дочитать.
+   PICTURE: схема системы из четырёх этапов как связанная цепочка; путь клиента по профилю; рамки под скрины.
+   COLOUR and TYPE: белый, графитовый текст, тауп #645c52, нежно-голубой Pantone Cerulean #a6c0d9 точечно; Roslindale Cyrillic Display Condensed Light + Inter.
+   LAYOUT: одна колонка ~680px, широкие вставки до 1000px, номера разделов на полях, разрывы страниц для печати. */
+@font-face{font-family:Ros;src:url(fonts/ros-light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Ros;src:url(fonts/ros-xlight.woff2) format("woff2");font-weight:200;font-display:swap}
+:root{color-scheme:light dark;--blue:light-dark(#a6c0d9,#8fb0d0);--blueSoft:light-dark(#eef3f8,#1c232b);
+  --bg:light-dark(#ffffff,#171513);--ink:light-dark(#1c1b19,#efe9e1);--muted:light-dark(#5e5a55,#b4aca2);
+  --taupe:light-dark(#645c52,#cbb9a4);--soft:light-dark(#f6f4f1,#211e1b);--line:light-dark(#dcd7d0,#3a3530);
+  --deep:light-dark(#2b2723,#0f0e0d);--onDeep:#f6f1ea}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 19px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+b,strong{font-weight:600}
+.serif,h1,h2,h3,.big,.num{font-family:Ros,"Cormorant Garamond",Georgia,serif;font-style:normal;font-weight:300;letter-spacing:0}
+.wrap{max-width:780px;margin:0 auto;padding:0 max(5vw,16px)}
+.wide{max-width:1000px;margin:0 auto;padding:0 max(5vw,16px)}
+
+/* cover */
+.cover{background:var(--deep);color:var(--onDeep);padding:clamp(40px,7vw,96px) 0 clamp(36px,6vw,80px)}
+.cover .wide{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.by{font-size:14px;color:#cbb9a4;margin:0 0 22px}
+h1{font-size:clamp(40px,6.4vw,68px);line-height:1.02;margin:0 0 24px;text-wrap:balance}
+h1{font-weight:200;font-size:clamp(46px,7.4vw,80px);line-height:.98}
+.cover svg circle[r="54"]{fill:#a6c0d9}
+.cover h1{font-size:clamp(44px,6vw,68px)}
+.cover h1 .l1{color:var(--blue)}
+@media(min-width:900px){.cover h1 .l1{white-space:nowrap}}
+@media print{.cover h1 .l1{white-space:nowrap}.cover h1{font-size:40px}}
+.cover svg g g text{fill:#2b2723}
+.lead{font-size:18px;line-height:1.55;color:#e4dccf;margin:0;max-width:34em}
+.cover svg{width:100%;height:auto;display:block}
+
+/* toc */
+.toc{border-bottom:1px solid var(--line);padding:14px 0}
+.toc .wide{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px}
+.toc a{color:var(--muted);text-decoration:none;padding:6px 0}
+.toc a:hover{color:var(--ink)}
+@media(min-width:900px){.toc{position:sticky;top:0;background:var(--bg);z-index:2}}
+
+section{padding:clamp(44px,6vw,80px) 0 0}
+.num{color:rgba(166,192,217,.6);font-size:clamp(96px,13vw,140px);font-weight:300;line-height:.78;margin:0 0 -30px -4px;position:relative;z-index:0;pointer-events:none}
+.num+h2{position:relative;z-index:1}
+h2{font-size:clamp(36px,5.2vw,54px);line-height:1.02;margin:0 0 22px;text-wrap:balance}
+h3{font-size:34px;line-height:1.05;margin:44px 0 14px}
+h2+p,h3+p{margin-top:0}
+p{margin:0 0 18px}
+ul,ol{margin:0 0 20px;padding-left:1.2em}
+li{margin:0 0 8px}
+li::marker{color:var(--taupe)}
+.kicker{font-weight:500;color:var(--taupe);margin:30px 0 10px}
+
+blockquote,.pull{font-family:Ros,Georgia,serif;font-weight:300;font-size:clamp(26px,3.4vw,33px);line-height:1.15;color:var(--ink);border-left:3px solid var(--blue);margin:34px 0;padding:2px 0 2px 24px}
+
+.soft{background:var(--soft);border-radius:4px;padding:22px 24px;margin:26px 0}
+.soft p:last-child,.soft ul:last-child{margin-bottom:0}
+
+/* about me */
+.me{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center;margin:28px 0}
+.mecol{display:grid;gap:clamp(24px,4vw,56px)}
+.me .mecol:last-child{text-align:left}
+.me .stat{border-top:2px solid var(--blue);padding-top:14px}
+.me .stat .big{font-size:clamp(34px,4.4vw,50px);line-height:1;display:block;white-space:nowrap}
+.me .stat.name .big{white-space:normal;font-size:clamp(28px,3.4vw,38px)}
+.me .stat span:last-child{font-size:14px;color:var(--muted);line-height:1.45;display:block;margin-top:8px}
+.mephoto{margin:0}
+.mephoto img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:6px;display:block}
+@media(max-width:720px){.me{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mephoto{grid-column:1/-1;order:-1;max-width:360px;justify-self:center;width:100%}}
+@media print{.me{break-inside:avoid}.mephoto img{max-height:110mm}}
+/* system map around Nino's profile */
+.sysmap{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1.15fr) 56px minmax(0,1fr);grid-template-areas:"i1 a1 ph a3 i3" "i2 a2 ph a4 i4";column-gap:10px;row-gap:clamp(20px,3vw,40px);align-items:center;margin:36px 0}
+.sysphoto{grid-area:ph;margin:0}
+.sysphoto img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.sysphoto figcaption{text-align:center}
+.si{border-top:2px solid var(--blue);padding-top:12px}
+.si .sn{font-family:Ros,serif;font-weight:300;font-size:44px;line-height:1;color:var(--taupe);display:block;margin-bottom:6px}
+.si b{display:block;font-size:16px;margin-bottom:6px}
+.si span:last-child{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+.ar{position:relative;height:2px;background:var(--blue);align-self:center}
+.ar::after{content:"";position:absolute;top:50%;width:9px;height:9px;border-top:2px solid var(--blue);border-right:2px solid var(--blue)}
+.ar.r::after{right:0;transform:translateY(-50%) rotate(45deg)}
+.ar.l::after{left:0;transform:translateY(-50%) rotate(-135deg)}
+@media(max-width:760px){
+  .sysmap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"ph ph" "i1 i2" "i3 i4"}
+  .sysphoto{max-width:380px;justify-self:center;width:100%}
+  .ar{display:none}
+}
+@media(max-width:420px){.sysmap{grid-template-columns:1fr;grid-template-areas:"ph" "i1" "i2" "i3" "i4"}}
+@media print{.sysmap{break-inside:avoid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1.1fr) 40px minmax(0,1fr)}}
+.sysmap2{margin:36px 0}
+.sysmap2 svg{width:100%;height:auto;display:block}
+.sysmap2 .sv-narrow{display:none;max-width:440px;margin:0 auto}
+@media(max-width:640px){.sysmap2 .sv-wide{display:none}.sysmap2 .sv-narrow{display:block}}
+@media print{.sysmap2{break-inside:avoid}.sysmap2 .sv-wide{display:block!important}.sysmap2 .sv-narrow{display:none!important}}
+.y27{color:#4a76a3;border-left:3px solid var(--blue);padding:2px 0 2px 22px;margin:30px 0}
+.y27 .kicker{color:#4a76a3;margin-top:0}
+.y27 b{color:#3d6894}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:28px 0}
+.stats div{padding:20px 14px 18px 0}
+.stats .big{font-size:clamp(30px,4vw,42px);line-height:1;display:block;color:var(--ink);white-space:nowrap}
+.stats span:last-child{font-size:13.5px;color:var(--muted);line-height:1.4;display:block;margin-top:8px}
+
+/* system figure */
+.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:32px 0;counter-reset:s}
+.sys div{border-top:2px solid var(--blue);padding:16px 18px 0 0;position:relative}
+.sys div::before{counter-increment:s;content:counter(s);font-family:Ros,serif;font-weight:300;font-size:50px;line-height:1;color:var(--taupe);display:block;margin-bottom:10px}
+.sys b{display:block;margin-bottom:6px;font-size:16px}
+.sys span{font-size:14.5px;color:var(--muted);line-height:1.5;display:block}
+
+/* result */
+.result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px;background:var(--blue);margin:28px 0;border:1px solid var(--blue)}
+.result div{background:var(--blueSoft);padding:24px}
+.result .big{font-size:clamp(40px,6vw,58px);line-height:1;display:block;white-space:nowrap}
+.result span:last-child{color:var(--muted);font-size:14.5px;display:block;margin-top:8px}
+
+/* screenshot slots */
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin:26px 0}
+.shot{aspect-ratio:9/16;max-height:420px;border:1px dashed var(--taupe);border-radius:6px;display:grid;place-items:center;text-align:center;padding:18px;color:var(--taupe);font-size:14px;background:var(--soft)}
+.shot.land{aspect-ratio:4/3}
+figure{margin:30px 0}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:10px}
+.path svg{width:100%;height:auto;display:block}
+
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:28px 0;align-items:start}
+.pics figure{margin:0}
+.pics img,.chat img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+.pics .tag{display:inline-block;font-size:13px;font-weight:500;background:var(--blueSoft);color:var(--ink);padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.chat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0;align-items:start}
+@media(max-width:560px){.chat{grid-template-columns:1fr}}
+.todo{border:1px dashed var(--taupe);border-radius:6px;padding:14px 18px;color:var(--taupe);font-size:15px;margin:20px 0}
+.todo b{font-weight:600}
+
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:24px 0}
+.case{border:1px solid var(--line);border-radius:6px;padding:20px}
+.case .serif{font-size:24px;line-height:1.1;margin:0 0 10px}
+.case p{font-size:15px;color:var(--muted);margin:0}
+
+/* offer */
+.offer{background:var(--deep);color:var(--onDeep);margin-top:clamp(56px,7vw,96px);padding:clamp(44px,6vw,80px) 0}
+.offer h2{color:var(--onDeep)}
+.offer .num{color:rgba(166,192,217,.5)}
+.offer li::marker{color:#cbb9a4}
+.offer .plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#4a433c;border:1px solid #4a433c;margin:28px 0}
+.offer .plan div{background:var(--deep);padding:20px}
+.offer .plan .big{font-size:36px;line-height:1;display:block;color:#fff}
+.offer .plan span:last-child{font-size:14px;color:#cbb9a4;display:block;margin-top:8px}
+.offer h3{color:#fff;margin-top:40px}
+.offer .plan.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.offer .plan.two .big{color:var(--blue);font-size:44px}
+.offer .plan.two span:last-child{font-size:16px;color:#f6f1ea}
+@media(max-width:640px){.offer .plan.two{grid-template-columns:1fr}}
+.cta{display:inline-block;background:#a6c0d9;color:#1c1b19;text-decoration:none;font-weight:500;padding:14px 26px;border-radius:40px;margin-top:10px;min-height:44px}
+.cta:focus-visible,.toc a:focus-visible{outline:2px solid var(--taupe);outline-offset:3px}
+.offer .todo{color:#cbb9a4;border-color:#8a7d6e}
+footer{padding:28px 0 40px;font-size:13.5px;color:var(--muted)}
+
+@media(max-width:720px){
+  .cover .wide{grid-template-columns:1fr}
+  .cover svg{max-width:340px}
+  .stats{grid-template-columns:1fr}
+  .sys{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}
+  .offer .plan{grid-template-columns:1fr}
+}
+@media(max-width:420px){.result{grid-template-columns:1fr}.sys{grid-template-columns:1fr}}
+
+/* PDF / печать */
+@page{size:A4;margin:16mm 16mm 18mm}
+@media print{
+  :root{color-scheme:light;--blue:#a6c0d9;--blueSoft:#eef3f8;--bg:#fff;--ink:#1c1b19;--muted:#5e5a55;--taupe:#645c52;--soft:#f6f4f1;--line:#dcd7d0;--deep:#2b2723}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:11.5pt;line-height:1.6}
+  .toc{display:none}
+  .wrap,.wide{max-width:none;padding:0}
+  .cover{padding:22mm 12mm;min-height:255mm;display:flex;align-items:center;break-after:page;border-radius:3px}
+  .shot{max-height:70mm;aspect-ratio:auto;height:60mm}
+  .cover .wide{width:100%}
+  section{padding-top:26px}
+  h2,h3{break-after:avoid}
+  .sys,.stats,.result,figure,.soft,blockquote,.case,.shots,.plan,.chat img{break-inside:avoid}
+  .pics img{max-height:120mm;width:auto;max-width:100%}
+  .chat img{max-height:85mm;width:auto;max-width:100%}
+  .num{break-after:avoid}
+  #cases{break-before:page}
+  .s-break{break-before:page}
+  .offer{padding:14mm 12mm;break-before:page;border-radius:3px}
+}
+
+.good{font-family:Ros,Georgia,serif;font-weight:300;font-size:clamp(38px,5.6vw,58px);line-height:1;color:var(--ink);background:var(--blueSoft);border-left:4px solid var(--blue);padding:26px 28px;margin:36px 0 24px;border-radius:4px}
+@media print{.good{break-inside:avoid;break-after:avoid}}
+/* режим редактирования */
+.editbar{position:fixed;right:16px;bottom:16px;z-index:10;display:none;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:40px;padding:6px;box-shadow:0 6px 24px rgba(0,0,0,.12);font-size:14px}
+.editbar.on{display:flex}
+.editbar button{font:500 14px Inter,sans-serif;min-height:40px;padding:0 18px;border-radius:30px;border:0;cursor:pointer;background:var(--soft);color:var(--ink)}
+.editbar button.main{background:var(--deep);color:var(--onDeep)}
+.editbar button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.editbar .st{color:var(--muted);padding:0 8px}
+body.editing [data-ed]{outline:1px dashed transparent;border-radius:3px;transition:outline-color .15s}
+body.editing [data-ed]:hover{outline-color:var(--blue)}
+body.editing [data-ed]:focus{outline:2px solid var(--blue);outline-offset:3px}
+.fmtbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:11;display:none;gap:4px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:40px;padding:6px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+body.editing .fmtbar{display:flex}
+body.editing main [data-empty]{outline:1px dashed #a6c0d9;outline-offset:2px;min-height:1.2em}
+#delbtn{position:absolute;display:none;z-index:12;width:26px;height:26px;padding:0;border-radius:50%;border:1px solid var(--line);background:#fff;color:#b04a4a;font:600 16px/1 Inter,sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.14)}
+body.editing main .del-hover{outline:2px dashed #d9a0a0;outline-offset:4px;background:rgba(217,160,160,.08)}
+.fmtbar button{font:500 14px Inter,sans-serif;min-width:40px;min-height:38px;padding:0 12px;border-radius:30px;border:0;cursor:pointer;background:var(--soft);color:var(--ink)}
+.fmtbar button:hover{background:var(--blueSoft)}
+@media(max-width:700px){.fmtbar{bottom:72px}}
+@media print{.editbar,.fmtbar{display:none!important}}
+#sidebtn{position:fixed;top:14px;right:16px;z-index:11;font:500 13px Inter,system-ui,sans-serif;background:#fff;color:#3d6894;border:1px solid #a6c0d9;border-radius:30px;padding:8px 16px;cursor:pointer;box-shadow:0 4px 14px rgba(74,118,163,.12)}
+#sidebtn:hover{background:#eef3f8}
+#side{position:fixed;top:0;right:0;bottom:0;width:400px;overflow:auto;background:#fbfaf8;border-left:1px solid #e4dfd8;padding:64px 26px 100px;z-index:9;font:14px/1.55 Inter,system-ui,sans-serif;color:#2b2723;box-shadow:-6px 0 24px rgba(0,0,0,.06);user-select:text}
+#side[hidden]{display:none}
+body.side{margin-right:400px}
+body.side #sidebtn{right:26px}
+#side .sdhead{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#7d9cbd;margin:0 0 6px}
+#side .sdnote{font-size:12.5px;color:#8a8279;margin:0 0 18px}
+#side h4{font-family:Ros,Georgia,serif;font-weight:300;font-size:24px;line-height:1.15;margin:28px 0 10px;color:#2b2723}
+#side h5{font-size:15px;font-weight:600;margin:20px 0 8px;color:#3d6894}
+#side p{margin:0 0 10px}
+#side ul{margin:0 0 12px;padding-left:18px}
+#side li{margin:0 0 6px}
+@media(max-width:900px){#side{width:100%}body.side{margin-right:0}}
+@media print{footer{display:none!important}#side,#sidebtn{display:none!important}body.side{margin-right:0}}
+</style><style>artifact-sync,artifact-local{display:contents}</style>
+<style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style></head>
+<body>
+
+<header class="cover">
+  <div class="wide">
+    <div>
+      <p class="by">Лиза · @lizanderfa · продажи с блога</p>
+      <h1><span class="l1">Money с блога в 2027:</span><br>как продавать<br>по‑новому<br>без большой<br>аудитории</h1>
+      <p class="lead">Разбор на примере ученицы: <b>$3.200 за 1 месяц</b>&nbsp;на 1600 подписчиках и без постоянного контента</p>
+    </div>
+    <svg viewBox="0 0 400 400" role="img" aria-label="Четыре этапа системы вокруг блога 2027 года">
+      <circle cx="200" cy="200" r="128" fill="none" stroke="#cbb9a4" stroke-opacity=".7" stroke-width="1" stroke-dasharray="2 6"></circle>
+      <g font-family="Ros,Georgia,serif" font-weight="300" text-anchor="middle">
+        <g><circle cx="200" cy="66" r="54" fill="#f6f1ea"></circle><text x="200" y="61" font-size="34" fill="#645c52">1</text><text x="200" y="81" font-size="15" fill="#2b2723">позициони-</text><text x="200" y="97" font-size="15" fill="#2b2723">рование</text></g>
+        <g><circle cx="334" cy="200" r="54" fill="#f6f1ea"></circle><text x="334" y="203" font-size="34" fill="#645c52">2</text><text x="334" y="223" font-size="15" fill="#2b2723">упаковка</text></g>
+        <g><circle cx="200" cy="334" r="54" fill="#f6f1ea"></circle><text x="200" y="337" font-size="34" fill="#645c52">3</text><text x="200" y="357" font-size="15" fill="#2b2723">контент</text></g>
+        <g><circle cx="66" cy="200" r="54" fill="#f6f1ea"></circle><text x="66" y="203" font-size="34" fill="#645c52">4</text><text x="66" y="223" font-size="15" fill="#2b2723">трафик</text></g>
+        <text x="200" y="194" font-size="28" fill="#f6f1ea">блог</text>
+        <text x="200" y="224" font-size="28" fill="#f6f1ea">2027 года</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+
+<main>
+<section id="market"><div class="wrap">
+  <p class="num">1</p>
+  <h2>Что произошло с продажами в инст и какие блоги будут продавать в 2027</h2>
+  <p style="font-size:22px;line-height:1.35;font-weight:600;margin-top:10px">Узнаёте себя?</p>
+  <div class="pains" style="display:flex;flex-direction:column;gap:14px;margin:22px 0 28px">
+    <div style="display:flex;gap:20px;align-items:flex-start;background:var(--blueSoft);border-radius:16px;padding:20px 24px"><div aria-hidden="true" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:52px;line-height:.9;color:#a6c0d9;min-width:30px">1</div><p style="margin:0"><b><span data-f="blue" style="color:#4a76a3">«Блог вроде есть, но его как будто нет»</span></b><br>Шапка заполнена на скорую руку, в профиле 1–2 поста. Клиенты приходят по сарафану, а блог вы откладываете «на потом, когда будет время».</p></div>
+    <div style="display:flex;gap:20px;align-items:flex-start;background:var(--blueSoft);border-radius:16px;padding:20px 24px"><div aria-hidden="true" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:52px;line-height:.9;color:#a6c0d9;min-width:30px">2</div><p style="margin:0"><b><span data-f="blue" style="color:#4a76a3">«Я веду блог, но он не продаёт»</span></b><br>Вы показываете свои работы, делитесь жизнью, подписчики вас любят, но просто смотрят, ставят лайки, пишут «вау, как красиво» и НЕ покупают.</p></div>
+    <div style="display:flex;gap:20px;align-items:flex-start;background:var(--blueSoft);border-radius:16px;padding:20px 24px"><div aria-hidden="true" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:52px;line-height:.9;color:#a6c0d9;min-width:30px">3</div><p style="margin:0"><b><span data-f="blue" style="color:#4a76a3">«Я всё сделала как учили, а клиентов нет»</span></b><br>Вы прошли 1–2 обучения, оформили профиль и хайлайты, воронки, снимаете рилс, подсматриваете, что работает у конкурентов. А продажи все равно случайные — и кажется, что у других работает, а у вас нет.</p></div>
+  </div>
+  
+  <p class=""><b>И первая мысль: нужно снимать больше reels, чтобы что-то залетело и принесло подписчиков и клиентов</b></p>
+  <p style="font-size:22px;line-height:1.35;font-weight:600;margin-top:30px"><span data-f="blue" style="color:#4a76a3">А что, если проблема не в том, что у вас не залетают reels?</span></p>
+  <div class="why2" style="border:1.5px solid #a6c0d9;border-radius:18px;padding:26px 26px 22px;margin:22px 0 8px">
+    <p style="margin:0 0 18px;font-weight:600">За последние 2 года продавать через блог стало заметно сложнее. Почему:</p>
+    <div style="display:flex;flex-wrap:wrap;gap:16px">
+      <div style="flex:1 1 240px;background:#f6f4f1;border-radius:14px;padding:18px 20px"><div aria-hidden="true" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:44px;line-height:1;color:#a6c0d9;margin-bottom:8px">01</div><p style="margin:0"><b>Контента стало слишком много.</b> Появилась мода на контент-заводы, поэтому люди перенасытились контентом.</p></div>
+      <div style="flex:1 1 240px;background:#f6f4f1;border-radius:14px;padding:18px 20px"><div aria-hidden="true" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:44px;line-height:1;color:#a6c0d9;margin-bottom:8px">02</div><p style="margin:0"><b>Контент стал искусственным.</b> Когда нужно много и быстро, контент упрощается, промпты из ЧАТА ГПТ, пересказ теории — из блогов пропал человек: его опыт, его личность, его мнение.</p></div>
+    </div>
+  </div>
+  <p class="good">Но хорошая новость для вас!</p>
+  <p>Люди не перестали покупать и никогда не перестанут: у них всегда будут вопросы и проблемы, которые хочется решить<br><br>Просто теперь покупают осознаннее: людям нужно БОЛЬШЕ ДОВЕРИЯ И СМЫСЛОВ!</p>
+  <div class="soft">
+    <p class="kicker" style="margin-top:0">Поэтому в 2027 выиграют:</p>
+    <ol>
+      <li><b>Небольшие блоги, но с сильной упаковкой,</b> уникальным позиционированием и экспертным не душным контентом</li>
+      <li><b>Блоги, в которых есть человек с твёрдой экспертностью и своим мнением.</b> Эксперт раскрывает свой опыт через себя, свой опыт, практику, транслирует свою личность (не жизнь! а именно личность) и не превращается в википедию и ChatGPT</li>
+      <li class=""><b>Те, кто понимает, с какого контента люди покупают,</b> а не просто повторяют за конкурентами нужно — теперь вам нужно не просто копировать, а понимать что именно и зачем снимать для продаж</li>
+    </ol>
+  </div>
+  <p>И самое важное: такому блогу не нужны долгие прогревы и огромные охваты. Когда контент правильный, люди доверяют и покупают быстро — именно эту систему я покажу дальше</p>
+</div></section>
+
+<section id="me"><div class="wrap">
+  <p class="num">2</p>
+  <h2>Кто я и чем мой подход отличается</h2>
+</div>
+<div class="wide"><div class="me">
+  <div class="mecol">
+    <div class="stat name"><span class="big">Меня зовут Лиза</span><span>маркетолог, эксперт по<br>продажам с блога</span></div>
+    <div class="stat"><span class="big">6 лет</span><span>в маркетинге и таргете</span></div>
+  </div>
+  <figure class="mephoto"><img src="img/liza-2.jpg" alt="Лиза, автор статьи"></figure>
+  <div class="mecol">
+    <div class="stat"><span class="big">6 лет</span><span>веду свой блог и продаю через него: клиенты, запуски, услуги</span></div>
+    <div class="stat"><span class="big">$100.000+</span><span>с блога, где было всего 3&nbsp;000 подписчиков (старый блог)</span></div>
+  </div>
+</div></div>
+<div class="wrap">
+  <p class="kicker">Чем мой подход отличается</p>
+  <p><b>Я не даю шаблонные инструменты продаж, а подбираю стратегию под нишу эксперта и его ситуацию.</b>&nbsp;Я не говорю каждому вести сторис и снимать рилс каждый день — я подбираю то, что нужно именно вам, тк шаблонные инструменты работают только у залетных "счастливчиков"</p>
+  <p><b>Я умею делать контент, с которого покупают</b> — не ради сохранений и просмотров, а смысловой контент, который приводит реальных клиентов. Он может даже не залетать, но все равно приносит $</p>
+</div></section>
+
+<section id="system" class="s-break"><div class="wrap">
+  <p class="num">3</p>
+  <h2>Система блога в 2027, которая продаёт</h2>
+  <p>Эту систему я разберу на примере своей ученицы, которая только за последний месяц сделала <b>3.200$ НА БЛОГЕ в 1600 подписчиков</b></p>
+  <p style="background:var(--blueSoft);color:#3d6894;border-radius:10px;padding:20px 24px;margin:24px 0"><b>Эта статья — ваша МАРШРУТНАЯ КАРТА, чтобы получить такие же продажи в своем блоге</b></p>
+  <div class="chat" style="align-items:center">
+    <img src="img/msg-october.jpg" alt="Сообщение Нино: за октябрь 1500 долларов, клиенты нашли меня в поиске, и 1700 долларов проекты с рекламы">
+    <img src="img/msg-purchase.jpg" alt="Сообщение Нино о покупке iPhone, которую она себе позволила">
+  </div>
+</div>
+<div class="wide"><figure class="sysmap2">
+<svg class="sv-wide" viewBox="0 0 1000 560" role="img" aria-label="Схема: четыре части системы ведут в профиль Нино — позиционирование, упаковка и воронки, продающий контент, трафик">
+<defs><marker id="ahsv-wide" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a6c0d9" stroke-width="1.4"></path></marker><clipPath id="cpsv-wide"><rect x="320.0" y="78.0" width="360" height="404" rx="10"></rect></clipPath></defs>
+<rect x="320.0" y="78.0" width="360" height="404" rx="10" fill="#fff" stroke="var(--line)"></rect>
+<image href="img/nino-profile.jpg" x="320.0" y="78.0" width="360" height="404" preserveAspectRatio="xMidYMid slice" clip-path="url(#cpsv-wide)"></image>
+<line x1="214.3" y1="145.9" x2="310.0" y2="198.0" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-wide)"></line>
+<circle cx="130" cy="100" r="86" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="130" y="81" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="32" style="fill:var(--blue)">1</text>
+<text x="130" y="111" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">позициони-</text>
+<text x="130" y="138" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">рование</text>
+<line x1="214.3" y1="414.1" x2="310.0" y2="362.0" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-wide)"></line>
+<circle cx="130" cy="460" r="86" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="130" y="441" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="32" style="fill:var(--blue)">2</text>
+<text x="130" y="471" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">упаковка</text>
+<text x="130" y="498" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">и воронки</text>
+<line x1="785.7" y1="145.9" x2="690.0" y2="198.0" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-wide)"></line>
+<circle cx="870" cy="100" r="86" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="870" y="81" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="32" style="fill:var(--blue)">3</text>
+<text x="870" y="111" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">продающий</text>
+<text x="870" y="138" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">контент</text>
+<line x1="785.7" y1="414.1" x2="690.0" y2="362.0" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-wide)"></line>
+<circle cx="870" cy="460" r="86" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="870" y="441" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="32" style="fill:var(--blue)">4</text>
+<text x="870" y="484.5" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="26" style="fill:var(--ink)">трафик</text>
+</svg>
+<svg class="sv-narrow" viewBox="0 0 400 560" role="img" aria-label="Схема: четыре части системы ведут в профиль Нино — позиционирование, упаковка и воронки, продающий контент, трафик">
+<defs><marker id="ahsv-narrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a6c0d9" stroke-width="1.4"></path></marker><clipPath id="cpsv-narrow"><rect x="102" y="170" width="196" height="220" rx="10"></rect></clipPath></defs>
+<rect x="102" y="170" width="196" height="220" rx="10" fill="#fff" stroke="var(--line)"></rect>
+<image href="img/nino-profile.jpg" x="102" y="170" width="196" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cpsv-narrow)"></image>
+<line x1="118.5" y1="147.0" x2="129.0" y2="164.8" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-narrow)"></line>
+<circle cx="78" cy="78" r="70" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="78" y="66.8" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="22" style="fill:var(--blue)">1</text>
+<text x="78" y="85.6" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">позициони-</text>
+<text x="78" y="103.5" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">рование</text>
+<line x1="281.5" y1="147.0" x2="271.0" y2="164.8" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-narrow)"></line>
+<circle cx="322" cy="78" r="70" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="322" y="66.8" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="22" style="fill:var(--blue)">3</text>
+<text x="322" y="85.6" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">продающий</text>
+<text x="322" y="103.5" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">контент</text>
+<line x1="118.5" y1="413.0" x2="129.0" y2="395.2" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-narrow)"></line>
+<circle cx="78" cy="482" r="70" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="78" y="470.8" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="22" style="fill:var(--blue)">2</text>
+<text x="78" y="489.6" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">упаковка</text>
+<text x="78" y="507.4" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">и воронки</text>
+<line x1="281.5" y1="413.0" x2="271.0" y2="395.2" stroke="#a6c0d9" stroke-width="1.4" marker-end="url(#ahsv-narrow)"></line>
+<circle cx="322" cy="482" r="70" style="fill:var(--bg);stroke:var(--taupe)" stroke-width="1"></circle>
+<text x="322" y="470.8" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="22" style="fill:var(--blue)">4</text>
+<text x="322" y="498.5" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="17" style="fill:var(--ink)">трафик</text>
+</svg>
+</figure></div></section>
+
+<section id="case"><div class="wrap">
+  <p class="num"><br></p>
+  <h2>Давайте познакомимся с Нино</h2>
+  <div class="ninointro" style="display:flex;gap:22px;align-items:center;margin:8px 0 10px"><img src="img/nino-photo.jpg" alt="Нино, чёрно-белое фото" style="width:120px;height:150px;object-fit:cover;object-position:top;border-radius:10px;flex:none;display:block"><p style="font-size:21px;line-height:1.45;margin:0">Сейчас вы знаете её как таргетолога, которая заработала <b style="white-space:nowrap">$3.200 за месяц</b>. Но начинала она с…</p></div>
+</div>
+<div class="wrap">
+  <h3>Точка А</h3>
+  <ul>
+    <li>клиенты то есть, то нет, невозможно прогнозировать свой доход</li>
+    <li>рассылки и лидогенерация перестали работать</li>
+    <li>не умела продавать через блог и делать контент, который цепляет и приводит клиентов</li>
+    <li class="">хотела выделиться среди таргетологов, чтобы не быть просто очередным специалистом с типичным профилем</li>
+  </ul>
+  <p style="font-size:22px;line-height:1.35;font-weight:600;margin-top:30px">📎ЭТО БАЗА</p>
+  <p>= клиенты вроде бы есть, но <b>нет стабильности и уверенности.</b>&nbsp;<br><br>Напоминает отношения с мужчиной, вроде он есть, но стабильности и уверенности не дает ;)</p>
+  <p style="background:var(--blueSoft);color:#3d6894;border-left:4px solid #a6c0d9;border-radius:10px;padding:22px 26px;margin:28px 0;font-size:21px;line-height:1.45"><b>Блог в этом случае — лучший источник клиентов.</b> <br>Самое главное — знать, как им пользоваться, и знать свою личную систему блога.</p>
+
+  <h3 class="stage" style="font-size:56px;line-height:1.02;margin-top:56px">Этап 1. Позиционирование</h3>
+  <p><b><span data-f="blue" style="color:#4a76a3">Позиционирование — этап, пропустив который будет ощущение "Вроде все делаю правильно, но почему нет результата?"<br><br>А все потому, что вы выглядите в блоге как любой другой эксперт и ничем не отличаетесь:</span></b></p>
+  
+  <figure class="posmap" style="margin:22px 0 30px"><svg viewBox="0 0 660 330" role="img" aria-label="Схема: позиционирование — это для кого вы работаете, чем отличаетесь, в чём ваша сильная сторона, какие смыслы вы несёте" style="width:100%;height:auto;display:block;font-family:Inter,sans-serif"><defs><marker id="pmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#7d9cbd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></marker></defs><g fill="none" stroke="#7d9cbd" stroke-width="1.6" stroke-linecap="round" marker-end="url(#pmArrow)"><path d="M268 128 C 250 100, 240 82, 228 76"></path><path d="M268 202 C 250 230, 240 248, 228 254"></path><path d="M392 128 C 410 100, 420 82, 432 76"></path><path d="M392 202 C 410 230, 420 248, 432 254"></path></g><circle cx="330" cy="165" r="80" fill="#a6c0d9"></circle><text x="330" y="160" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="25" fill="#2b2723">позициони-</text><text x="330" y="188" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="25" fill="#2b2723">рование</text><g font-size="15" fill="#2b2723"><rect x="8" y="38" width="216" height="76" rx="26" fill="#eef3f8"></rect><text x="116" y="81" text-anchor="middle">для кого вы работаете</text><rect x="8" y="216" width="216" height="76" rx="26" fill="#eef3f8"></rect><text x="116" y="259" text-anchor="middle">чем отличаетесь</text><rect x="436" y="38" width="216" height="76" rx="26" fill="#eef3f8"></rect><text x="544" y="72" text-anchor="middle">в чём ваша</text><text x="544" y="92" text-anchor="middle">сильная сторона</text><rect x="436" y="216" width="216" height="76" rx="26" fill="#eef3f8"></rect><text x="544" y="243" text-anchor="middle">какие смыслы вы несёте</text><text x="544" y="262" text-anchor="middle" font-size="12" font-style="italic" fill="#4a76a3">для чего продаёте? что</text><text x="544" y="278" text-anchor="middle" font-size="12" font-style="italic" fill="#4a76a3">полезного даёте людям?</text></g></svg></figure>
+  
+  <div class="y27">
+    <p class="kicker" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:46px;line-height:1.05;letter-spacing:0;text-transform:none;color:#4a76a3;margin:0 0 22px">Что будет работать в 2027</p>
+    <p>Раньше для продаж с блога было достаточно быть просто экспертом с хорошими кейсами и результатами: <br>«я таргетолог», «я бьюти-мастер»</p>
+    <p><b>Сейчас вам нужно одним коротким предложением объяснить, кто вы на языке выгоды для клиента.</b></p>
+    <ul style="list-style:none;padding-left:0;margin:18px 0 22px">
+      <li style="margin:0 0 18px" class=""><br><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" style="flex:none;margin-top:4px"><path d="M5 5 L15 15 M15 5 L5 15" fill="none" stroke="#7d9cbd" stroke-width="1.6" stroke-linecap="round"></path></svg><span>не просто "колорист"</span><br><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" style="flex:none;margin-top:4px"><path d="M3.5 10.5 L8 15 L16.5 4.5" fill="none" stroke="#4a76a3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><b>Колорист, после которого волосы остаются живыми. Работаю по формуле окрашивания, которая защищает качество волос</b></li>
+      <li style="margin:0 0 18px"><br><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" style="flex:none;margin-top:4px"><path d="M5 5 L15 15 M15 5 L5 15" fill="none" stroke="#7d9cbd" stroke-width="1.6" stroke-linecap="round"></path></svg><span>не просто астролог</span><br><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" style="flex:none;margin-top:4px"><path d="M3.5 10.5 L8 15 L16.5 4.5" fill="none" stroke="#4a76a3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><b>астролог, который покажет по вашей карте стратегию, чтобы стать обеспеченной, построить классные отношения и быть реализованным счастливым человеком</b></li>
+    </ul>
+    <p style="background:var(--blueSoft);color:#3d6894;border-radius:10px;padding:20px 24px;margin:24px 0"><b>И главное:</b> такое позиционирование не берут у конкурента и не просят у ChatGPT<br><br><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">Его распаковывают из себя: <br></span>- из вашей личности<br>- сильных сторон<br>- регалий<br>- знаний и опыта</p>
+  </div>
+  <p><b><br>Позиционирование с Нино мы не выдумывали из головы, а взяли из её личности и сильных сторон<br></b><br>Изначально она хотела показывать себя в блоге «серьезным» экспертом и работать в более мужских нишах: ремонт, недвижимость, машины и т.д.<br><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px"><br>Но не потому, что хотела с ними работать, а потому что казалось:<br>там больше платят<br></span></p>
+  
+  <p class="">НО! Сама она очень мягкая и женственная👇🏼</p>
+  <figure style="max-width:340px;margin:26px auto"><img src="img/nino-photo.jpg" alt="Нино, чёрно-белое фото" style="width:100%;height:auto;display:block;border-radius:6px"></figure>
+  <p style="font-size:21px;line-height:1.4;font-weight:600;margin-top:30px">Поэтому мы пошли в обратную сторону —<br>в мягкие женские ниши:</p>
+  <p>- у неё уже были кейсы с бьюти и фотографами<br>- и она идеально подходит даже как человек</p>
+  <div class="soft">
+    <p class="kicker" style="margin-top:0"><span data-f="big" style="font-size:1.25em;font-weight:600">Так сложилось ее позиционирование:</span></p>
+    <p class="serif" style="font-size:28px;line-height:1.2;margin-bottom:12px">Таргетолог с креативным подходом в рекламе для женских эстетичных ниш</p>
+    
+  </div>
+  <div class="pics" style="grid-template-columns:1fr;justify-items:center">
+    <figure style="max-width:380px;text-align:center"><img src="img/after-head.jpg" alt="Шапка профиля Нино после работы: 1 635 подписчиков" style="margin:0 auto"><figcaption style="margin-top:12px;font-size:15px;color:#3d6894">Позиционирование мы зашили в шапку <br>профиля, в визуал и темы контента</figcaption></figure>
+  </div>
+
+  <h3 class="stage" style="font-size:56px;line-height:1.02;margin-top:56px">Этап 2. Упаковка и воронки</h3>
+  <p>Кажется, инфы про упаковку уже стоооолько... Но до сих пор когда ко мне приходят эксперты, я вижу одни и те же ошибки:</p>
+  <p style="font-size:22px;line-height:1.35;font-weight:600;margin-top:18px">упаковка есть, но она не продаёт :(</p>
+  
+  <ul>
+    <li><b>темы не те — </b>взяты у конкурентов,&nbsp;не цепляют ваших клиентов и не мотивируют покупать</li>
+    <li><b>темы раскрыты неправильно —&nbsp;</b>человек посмотрел рилс или прочитал хайлайт и вышел, желания оставлять заявку нет</li>
+  </ul>
+  <p><b>А задача упаковки, чтобы человек прошел этот путь:</b></p>
+</div>
+<div class="wide"><figure class="path">
+  <svg viewBox="0 0 960 150" role="img" aria-label="Путь клиента по профилю: прочитал шапку, посмотрел посты и рилс, посмотрел хайлайты, оставил заявку">
+    <g fill="none" stroke="currentColor" style="color:var(--taupe)">
+      <path d="M100 75 H850" stroke-width="1.5" stroke-dasharray="3 7"></path>
+      <path d="M846 67 L862 75 L846 83" stroke-width="1.5"></path>
+    </g>
+    <g font-family="Inter,sans-serif" text-anchor="middle" style="fill:var(--ink)">
+      <circle cx="100" cy="75" r="62" style="fill:var(--soft);stroke:var(--taupe)"></circle>
+      <text x="100" y="71" font-size="15">прочитал</text><text x="100" y="90" font-size="15">шапку</text>
+      <circle cx="350" cy="75" r="62" style="fill:var(--soft);stroke:var(--taupe)"></circle>
+      <text x="350" y="71" font-size="15">посмотрел</text><text x="350" y="90" font-size="15">посты и рилс</text>
+      <circle cx="600" cy="75" r="62" style="fill:var(--soft);stroke:var(--taupe)"></circle>
+      <text x="600" y="71" font-size="15">посмотрел</text><text x="600" y="90" font-size="15">хайлайты</text>
+      <circle cx="850" cy="75" r="62" style="fill:var(--taupe)"></circle>
+      <text x="850" y="71" font-size="15" style="fill:var(--bg)">оставил</text><text x="850" y="90" font-size="15" style="fill:var(--bg)">заявку</text>
+    </g>
+  </svg>
+  <figcaption><br></figcaption>
+</figure></div>
+<div class="wrap">
+  <p style="font-size:22px;line-height:1.35;font-weight:600;margin-top:30px">Просто красивый профиль и продающая упаковка —<br>не одно и то же:</p>
+  <figure class="cmp" style="margin:22px 0 30px"><svg viewBox="0 0 640 330" role="img" aria-label="Просто красивый профиль: посмотрел, «красиво», ушёл. Продающая упаковка: узнал себя, начал доверять, оставил заявку" style="width:100%;height:auto;display:block;font-family:Inter,sans-serif"><defs><marker id="cmpA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#7d9cbd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></marker><marker id="cmpG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#b8b0a6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></marker></defs><text x="160" y="28" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="24" fill="#8a8178">Просто красивый профиль</text><text x="480" y="28" text-anchor="middle" font-family="Ros,Georgia,serif" font-weight="300" font-size="24" fill="#4a76a3">Продающая упаковка</text><line x1="320" y1="10" x2="320" y2="320" stroke="#e5e0d8" stroke-width="1"></line><g font-size="16" text-anchor="middle"><rect x="50" y="56" width="220" height="56" rx="26" fill="#f6f4f1"></rect><text x="160" y="89" fill="#8a8178">посмотрел</text><rect x="50" y="152" width="220" height="56" rx="26" fill="#f6f4f1"></rect><text x="160" y="185" fill="#8a8178">«красиво»</text><rect x="50" y="248" width="220" height="56" rx="26" fill="none" stroke="#d8d1c7" stroke-dasharray="4 5"></rect><text x="160" y="281" fill="#8a8178">ушёл</text><rect x="370" y="56" width="220" height="56" rx="26" fill="#eef3f8"></rect><text x="480" y="89" fill="#2b2723">узнал себя</text><rect x="370" y="152" width="220" height="56" rx="26" fill="#eef3f8"></rect><text x="480" y="185" fill="#2b2723">начал доверять</text><rect x="370" y="248" width="220" height="56" rx="26" fill="#a6c0d9"></rect><text x="480" y="281" fill="#2b2723" font-weight="600">оставил заявку</text></g><g fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M160 116 L160 146" stroke="#b8b0a6" marker-end="url(#cmpG)"></path><path d="M160 212 L160 242" stroke="#b8b0a6" marker-end="url(#cmpG)"></path><path d="M480 116 L480 146" stroke="#7d9cbd" marker-end="url(#cmpA)"></path><path d="M480 212 L480 242" stroke="#7d9cbd" marker-end="url(#cmpA)"></path></g></svg></figure>
+  <div class="y27">
+    <p class="kicker" style="font-family:Ros,Georgia,serif;font-weight:300;font-size:46px;line-height:1.05;letter-spacing:0;text-transform:none;color:#4a76a3;margin:0 0 22px">Что будет работать в 2027?</p>
+    <p><b>= упаковка, в которую заложено позиционирование:<br></b><br>✕ искусственный профиль с сухой пользой из ChatGPT<br><b>✓ профиль, где видно личность, сильное мнение, опыт и экспертность</b></p>
+    <ul style="list-style:none;padding-left:0;margin:18px 0 22px">
+      
+      
+    </ul>
+    <p><br><br><b>💡Нино не хотела вести блог регулярно, думаю, как и любой из вас: <br></b>вы эксперты в своей нише, а не блогеры, и хотите заниматься своей работой.<br><br>Поэтому мы сделали упаковку, которая показывала ее уникальность и <b>САМА прогревала</b> клиента до заявки</p>
+    <div class="pics">
+      <figure><span class="tag">Лента до</span><img src="img/feed-before.jpg" alt="Лента Нино до: личные фото и два экспертных поста"><figcaption><br></figcaption></figure>
+      <figure><span class="tag">Лента после</span><img src="img/feed-after.jpg" alt="Лента Нино после: закрепы и рилс с разборами ниш"><figcaption><br></figcaption></figure>
+    </div>
+    
+  </div>
+  
+  <div style="border-left:3px solid var(--blue);padding:2px 0 2px 22px;margin:40px 0 28px">
+  <p class="kicker" style="margin:0 0 8px;color:#4a76a3">Самое важное в 2027</p>
+  <p style="font-size:24px;line-height:1.3;font-weight:600;margin:0">= в блоге должны быть <span style="color:#4a76a3">вариативные воронки</span>, которые доводят нового человека до покупки</p>
+  <p style="font-size:21px;line-height:1.4;font-weight:600;margin-top:26px">У Нино мы выстроили 2 воронки:</p>
+  <ul style="font-size:19px;font-weight:500;margin-bottom:0">
+    <li>на её <span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">услуги таргетолога</span>, чтобы приходили проекты на ведение</li>
+    <li><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">на сопровождение:</span> вместе создали продукт по самостоятельному запуску рекламы для экспертов и бизнесов</li>
+  </ul>
+  </div>
+  <p style="margin-bottom:8px"><b>Обе воронки живут только в профиле:</b></p>
+  <ul>
+    <li>в хайлайтах</li>
+    <li>в рилс/постах</li>
+    <li>и одна в Google-форме</li>
+  </ul>
+  <p><i>Без лид-магнитов и мини-продуктов — стратегию мы всегда подбираем под человека, и в её случае хватает простых воронок.</i></p>
+  
+  <div class="chat" style="align-items:center">
+    <div style="position:relative;margin-bottom:56px">
+      <img src="img/head-form.jpg" alt="Шапка профиля Нино после: ссылка на Google-форму и кнопка «Оставить заявку»">
+      <svg viewBox="0 0 800 460" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none"><g fill="none" stroke="#7d9cbd" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M372 560 C 330 552, 292 530, 278 497 C 268 474, 272 450, 280 432"></path><path d="M256 452 C 266 444, 274 437, 281 430 C 288 440, 295 449, 304 458"></path></g><text x="392" y="574" font-family="Ros,Georgia,serif" font-weight="300" font-size="40" style="fill:#7d9cbd">воронка на Google-форму</text></svg>
+    </div>
+    <img src="img/msg-leads-blur.jpg" alt="Сообщение Нино: люди без остановки оставляют заявку через Google-форму">
+  </div>
+
+  <h3 class="stage" style="font-size:56px;line-height:1.02;margin-top:56px">Этап 3. Продающий контент</h3>
+  <p><b><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px"><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px"><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px"><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px"><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">Ну а тут самое интересное: <br></span></span></span></span></span></b>Мы уже наигрались с ИИ, полезным контентом и бесплатными промптами, которые дают искусственные рилс<br><br><b><span data-f="blue" style="color:#4a76a3">Поэтому блог с душным экспертным контентом больше не цепляет и не приводит клиентов</span></b></p>
+  <p><span data-f="big" style="font-size:1.25em;font-weight:600"><i>Сейчас началась эра <br></i><span data-f="blue" style="color:#4a76a3">ЛИЧНОСТИ + ЭКСПЕРТНОСТИ В БЛОГЕ</span><br></span></p>
+  <p>Это не значит, что нужно показывать свою жизнь — просто уже не получится написать ChatGPT «дай темы для рилс в моей нише» и снимать по списку.<br><br><br><span data-f="big" style="font-size:1.25em;font-weight:600">Продающий контент через личность <br>строится из 2-х вещей:</span></p>
+  <ul>
+    <li><b>Формат.</b> То, как вы подаете инфу: формат должен выделять вас и вытекать из вашего позиционирования.</li>
+    <li><b>Темы и смыслы.</b> Мало найти хорошую тему, важно правильно её раскрыть. Очень много рилс, где тема неплохая, но раскрыта не для клиента: скучная подача, говорим не на его языке, а как будто с коллегами.<br></li>
+  </ul>
+  
+  <div class="y27">
+    
+    
+    <p class=""><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">НАПРИМЕР:</span></p>
+    <p><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" style="display:inline-block;vertical-align:-3px;margin-right:8px"><path d="M5 5 L15 15 M15 5 L5 15" fill="none" stroke="#7d9cbd" stroke-width="1.6" stroke-linecap="round"></path></svg><b>Нутрициолог говорит: «Есть после 6 и худеть можно!»<br></b>— это обычный факт, такой рилс может снять кто угодно, даже я<br><br><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" style="display:inline-block;vertical-align:-3px;margin-right:8px"><path d="M3.5 10.5 L8 15 L16.5 4.5" fill="none" stroke="#4a76a3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg><b>А другой нутрициолог говорит: «Я ела после 6 и похудела на 5кг»</b> — это рилс про опыт и знания человека и такой принесет $</p>
+  </div>
+  <p><span data-f="big" style="font-size:1.25em;font-weight:600"><br>ЧТО МЫ СДЕЛАЛИ С Нино?</span></p>
+  <ul>
+    <li><b>Нашли формат:</b> рилс о том, как бы мы продвигали разные ниши и бизнесы. Формат популярный, его снимают многие, но мы сделали упор на те ниши, с которыми ассоциируется Нино и откуда могут прийти именно её клиенты</li>
+    <li><b>Правильно раскрыли смыслы.</b> Научились писать продающие тексты, в которых клиент видит себя, свое решение проблемы и доверяет благодаря правильной структуре и смыслам</li>
+  </ul>
+  <div class="pics" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))">
+    <figure><img src="img/reel-bonya.jpg" alt="Рилс Нино: разбор бренда косметики"><figcaption><br></figcaption></figure>
+    <figure><img src="img/reel-flowers.jpg" alt="Рилс Нино: эффективная реклама для цветочного магазина"><figcaption><br></figcaption></figure>
+    <figure><img src="img/reel-11000.jpg" alt="Рилс Нино: кейс 11 000 долларов косметологу"><figcaption><br></figcaption></figure>
+    <figure><img src="img/reel-grooming.jpg" alt="Рилс Нино: как бы я продвигала груминг, будучи таргетологом"><figcaption><br></figcaption></figure>
+  </div>
+
+  <h3 class="stage" style="font-size:56px;line-height:1.02;margin-top:56px">Этап 4. Трафик (привлечение аудитории)</h3>
+  <p>Частая ошибка, почему вы сидите без клиентов, это даже не ваша упаковка, а то, что ЕЕ НИКТО НЕ ВИДИТ <br><br><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">Вашим клиентам нужно откуда-то вас найти: <br></span>- через рекламу (если есть возможность запускать)<br>- через reels<br>- через коллабы с другими экспертами<br>- UGC блогеры</p>
+  <p><b>= когда в профиль пошёл трафик, упаковка начинает превращать его в заявки</b></p>
+  <div class="y27">
+    <p class="kicker"><span data-f="big" style="font-size:1.25em;font-weight:600">Что будет работать в 2027?</span></p>
+    <p><b>Не всем экспертам нужны залетные рилс, чтобы были клиенты.</b> <br><br>Рынок продаёт идею: будут залетные рилс — будут клиенты и продажи. <b>Но во многих нишах намного проще привлекать клиентов другими инструментами:</b></p>
+    <ul>
+      <li>рекламой</li>
+      <li>коллаборациями</li>
+      <li>рилс, которые набирают не миллионы, а несколько тысяч просмотров</li>
+    </ul>
+    <p><b>= этого уже достаточно, чтобы иметь поток клиентов каждый месяц</b></p>
+    
+    <p><br>Сидеть и ждать, пока залетит рилс, — это рулетка. Даже у экспертов с залетными рилс много роликов, которые не залетают. Вы можете годами снимать рилс и даже после реально крутых курсов не получать с них клиентов. А клиенты вам нужны здесь и сейчас, поэтому мы добавляем инструменты, которые дают их ЗДЕСЬ и СЕЙЧАС.</p>
+  </div>
+  <p>С Нино мы сделали продающие рилс и их же запустили<br>в рекламу через Фейсбук<br><i>(это самый простой способ запускать рекламу и экономить от 300$ на таргетологе, я всем клиентам рассказываю, как это сделать)</i></p>
+  
+  <p style="font-size:22px;line-height:1.35;font-weight:600;margin-top:30px">НО ЧТО ЕЩЕ КРУЧЕ:</p>
+  <p>Многие клиенты нашли её сами даже без рекламы: <br><b><span data-f="blue" style="color:#4a76a3">блог начал продвигаться органически</span></b></p>
+  <figure style="max-width:440px;margin:22px auto"><img src="img/msg-search.png" alt="Сообщение Нино: за октябрь 1500 долларов, клиенты просто в поиске нашли меня" style="width:100%;height:auto;display:block;border-radius:17px;border:2px solid #a6c0d9;box-shadow:0 4px 14px rgba(74,118,163,.12)"></figure>
+  
+</div></section>
+
+<section id="why"><div class="wrap">
+  <p class="num">5</p>
+  <h2>Почему у Нино получилось?</h2>
+  <p>Она не стала вести блог каждый день и снимать залетающие рилс — сторис и рилс в среднем выходят 1-2-3 раза в месяц</p>
+  <p><b><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">Разница в том, что инструменты заработали вместе, и каждый шаг был настроен под неё, а не по шаблону</span></b></p>
+  <p><span data-f="big" style="font-size:1.25em;font-weight:600"><span data-f="blue" style="color:#4a76a3">Вот что она писала мне в ноябре:</span></span></p>
+  <div class="chat">
+    <img src="img/msg-october.jpg" alt="Сообщение Нино: за октябрь 1500 долларов, клиенты нашли меня в поиске, и 1700 долларов проекты с рекламы">
+    <img src="img/msg-thanks.jpg" alt="Сообщение Нино: обучение по блогу было самым лучшим, отбоя от клиентов нет">
+    <img src="img/msg-purchase.jpg" alt="Сообщение Нино о покупке, которую она себе позволила">
+  </div>
+  
+  
+  
+  
+  
+</div></section>
+
+<section id="cases"><div class="wrap">
+  <p class="num">6</p>
+  <h2>«А если у меня другая ниша?»</h2>
+  
+  <p>Ниши разные, а логика одна:</p>
+</div>
+<div class="wide"><div class="cases">
+  <div class="case"><p class="serif"><span data-f="blue" style="color:#4a76a3">Ульяна, СММ-специалист</span></p><p>25 продаж 1-ого обучения по СММ с 0</p><div style="display:grid;gap:10px;margin-top:14px"><img src="img/case-ulyana-profile.jpg" alt="Профиль Ульяны" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)"><img src="img/case-ulyana-msg2.jpg" alt="Сообщение Ульяны: 25 человек итог" style="width:100%;height:auto;display:block"></div></div>
+  <div class="case"><p class="serif"><span data-f="blue" style="color:#4a76a3">Диана, астролог</span></p><p>Проходила несколько обучений по блогу, но результата не было, давали шаблонные инструменты<br><br><b style="font-size:17px;font-weight:600;color:var(--ink)">Со мной забила запись клиентами на месяц вперед</b></p><div style="display:grid;gap:10px;margin-top:14px"><img src="img/case-diana-profile.jpg" alt="Профиль Дианы" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)"><img src="img/case-diana-msg.jpg" alt="Сообщение Дианы о результате" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)"></div></div>
+  <div class="case"><p class="serif"><span data-f="blue" style="color:#4a76a3">Денис, мастер перманента</span></p><p>Вышел на 3000$ и даже начал обучать (до этого боялся, что никто не купит)</p><div style="display:grid;gap:10px;margin-top:14px"><img src="img/case-denis-story.jpg" alt="Сторис Дениса: сразу после обучения стал кейсом, заработав больше 3000 $" style="width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)"></div></div>
+</div></div>
+</section>
+
+<section id="pain"><div class="wrap">
+  <p class="num">7</p>
+  <h2>Почему я вроде делаю так же, но продаж нет?</h2>
+  <p>Я уверена, что многие из вас уже прошли хотя бы 1-2 обучения по блогу, по продажам, по рилс.</p>
+  <p class="">И кажется, что вы делаете всё так, как вас учили, или смотрите на конкурентов, у которых поток клиентов с блога, сравниваете свой контент и думаете: ну вроде у меня всё то же самое<br><br><b>= я понимаю это чувство:<br></b><span data-f="under" style="text-decoration:underline;text-decoration-color:#7d9cbd;text-decoration-thickness:2px;text-underline-offset:4px">вылазит синдром самозванца, кажется, что с вами что-то не так</span></p>
+  
+  
+  
+  <blockquote>Но продаёт не одна общая система, а система, которая настроена именно под вас</blockquote>
+  <p>Инструменты у всех одни: позиционирование, рилс, сторис, воронки, прогревы — но в каждой нише они работают по-разному.</p>
+  <p>Именно поэтому иногда вы просто натягиваете на себе те инструменты, которые именно вам не нужны или должны работать иначе — и <b>я как маркетолог знаю, как подобрать то, что нужно именно вам👇🏼</b></p>
+</div></section>
+
+<section id="offer" class="offer"><div class="wrap">
+  <p class="num">8</p>
+  <h2>Соберём эту систему лично под ваш блог</h2>
+  <p class=""><br><b><span data-f="big" style="font-size:1.25em;font-weight:600"><span style="color:#fff">Этим мы занимаемся на моем личном сопровождении:</span></span></b></p>
+  <figure class="flow" style="margin:26px 0 30px;max-width:660px;break-inside:avoid"><svg viewBox="0 0 660 640" role="img" aria-label="Схема сопровождения: Вы приходите ко мне со своим запросом и целью; Я анализирую ваш блог и нишу; Раскапываю уникальность и ваше позиционирование; Создаю стратегию продвижения вашего личного бренда; Вместе упаковываем блог и строим воронки; Я проверяю каждый ваш сторителлинг, рилс, сценарий, монтаж и помогаю усилить; Создаём контент, который будет вас выделять и приносить клиентов" style="width:100%;height:auto;display:block;font-family:Inter,sans-serif"><defs><marker id="flArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1 L8 5 L2 9" fill="none" stroke="#a6c0d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></marker></defs><g fill="none" stroke="#a6c0d9" stroke-width="1.6" stroke-linecap="round" marker-end="url(#flArrow)"><path d="M324 41 C 370 41, 410 47, 410 89"></path><path d="M336 125 C 290 125, 250 131, 250 173"></path><path d="M324 209 C 370 209, 410 215, 410 257"></path><path d="M336 302 C 290 302, 250 308, 250 359"></path><path d="M324 395 C 370 395, 410 401, 410 443"></path><path d="M336 488 C 290 488, 250 494, 250 545"></path></g><g><rect x="20" y="10" width="300" height="62" rx="31" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="52" cy="41" r="16" fill="#a6c0d9"></circle><text x="52" y="46" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">1</text><text x="80" y="37" font-size="15" fill="#f3ede5" font-weight="500">Вы приходите ко мне</text><text x="80" y="56" font-size="15" fill="#f3ede5" font-weight="400">со своим запросом и целью</text></g><g><rect x="340" y="94" width="300" height="62" rx="31" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="372" cy="125" r="16" fill="#a6c0d9"></circle><text x="372" y="130" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">2</text><text x="400" y="121" font-size="15" fill="#f3ede5" font-weight="500">Я анализирую</text><text x="400" y="140" font-size="15" fill="#f3ede5" font-weight="400">ваш блог и нишу</text></g><g><rect x="20" y="178" width="300" height="62" rx="31" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="52" cy="209" r="16" fill="#a6c0d9"></circle><text x="52" y="214" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">3</text><text x="80" y="205" font-size="15" fill="#f3ede5" font-weight="500">Раскапываю уникальность</text><text x="80" y="224" font-size="15" fill="#f3ede5" font-weight="400">и ваше позиционирование</text></g><g><rect x="340" y="262" width="300" height="80" rx="40" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="372" cy="302" r="16" fill="#a6c0d9"></circle><text x="372" y="307" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">4</text><text x="400" y="288" font-size="15" fill="#f3ede5" font-weight="500">Создаю стратегию</text><text x="400" y="307" font-size="15" fill="#f3ede5" font-weight="400">продвижения вашего</text><text x="400" y="326" font-size="15" fill="#f3ede5" font-weight="400">личного бренда</text></g><g><rect x="20" y="364" width="300" height="62" rx="31" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="52" cy="395" r="16" fill="#a6c0d9"></circle><text x="52" y="400" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">5</text><text x="80" y="390" font-size="15" fill="#f3ede5" font-weight="500">Вместе упаковываем блог</text><text x="80" y="410" font-size="15" fill="#f3ede5" font-weight="400">и строим воронки</text></g><g><rect x="340" y="448" width="300" height="80" rx="40" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="372" cy="488" r="16" fill="#a6c0d9"></circle><text x="372" y="493" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">6</text><text x="400" y="474" font-size="15" fill="#f3ede5" font-weight="500">Я проверяю каждый ваш</text><text x="400" y="493" font-size="15" fill="#f3ede5" font-weight="400">сторителлинг, рилс, сценарий,</text><text x="400" y="512" font-size="15" fill="#f3ede5" font-weight="400">монтаж и помогаю усилить</text></g><g><rect x="20" y="550" width="300" height="80" rx="40" fill="none" stroke="#a6c0d9" stroke-width="1.5"></rect><circle cx="52" cy="590" r="16" fill="#a6c0d9"></circle><text x="52" y="595" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2723">7</text><text x="80" y="576" font-size="15" fill="#f3ede5" font-weight="500">Создаём контент, который</text><text x="80" y="595" font-size="15" fill="#f3ede5" font-weight="400">будет вас выделять</text><text x="80" y="614" font-size="15" fill="#f3ede5" font-weight="400">и приносить клиентов</text></g></svg></figure>
+</div>
+<div class="wrap"><div class="plan">
+  <div><span class="big">6 недель</span><span>личной работы со мной 1 на 1</span></div>
+  <div><span class="big">2-3 созвона</span><span>упаковка блога, воронки, продающий контент, продвижение</span></div>
+  <div><span class="big">План на неделю</span><span>личная стратегия с моей подробной обратной связью</span></div>
+</div></div>
+<div class="wrap">
+  <h3>Что ты получишь за 6 недель:</h3>
+  <ul>
+    <li>блог, который продаёт без тебя: новый человек заходит в профиль и за пару минут понимает, кто ты, чем поможешь и как купить</li>
+    <li>система контента, из которой регулярно приходят заявки и ты не надеешься на сарафанку</li>
+    <li>готовая КАРТА ТЕМ на месяц вперёд, где ты точно знаешь, какой контент нужно делать для продаж</li>
+    <li>первые заявки уже во время работы, потому что мы внедряем, а не учимся теории</li>
+    <li>навык: ты понимаешь, почему контент продаёт, и дальше делаешь это сама</li>
+  </ul>
+  
+  
+  
+  <div aria-hidden="true" style="margin:64px 0 18px 10px;pointer-events:none;break-after:avoid;font-family:Ros,Georgia,serif;font-weight:300;font-size:140px;line-height:.75;color:rgba(166,192,217,.6)"><span style="display:inline-block;transform:skewX(-12deg)">!</span></div>
+  <h3 class="" style="position:relative;z-index:1;margin-top:0">Моя обратная связь — не пустышка</h3>
+  <p>На многих обучениях пишут «обратная связь», а по факту это пара общих фраз и «всё супер, продолжай».</p>
+  <p>У меня ты скидываешь каждое задание, и я разбираю его досконально: что усилить, что убрать, как сказать, чтобы у тебя купили — это полное погружение в твой блог</p>
+  <figure style="max-width:440px;margin:22px auto 28px"><img src="img/feedback-1.png" alt="Отзыв ученицы: твоя обратная связь это просто нечто, я даже не ожидала, что ты так досконально всё будешь проверять" style="width:100%;height:auto;display:block;border-radius:17px;border:2px solid #a6c0d9;box-shadow:0 4px 14px rgba(0,0,0,.25)"><figcaption style="text-align:center;color:#cbb9a4;font-size:14px;margin-top:10px">отзыв ученицы</figcaption></figure>
+  
+  <p class=""><b>Именно поэтому в месяц беру всего 2-3 человека, и места нужно бронировать заранее! <i>(можно забронировать место и начать работу с желаемого месяца)</i></b></p>
+  
+  <div style="margin:44px 0 10px;padding:clamp(26px,5vw,44px);border:1.5px solid #a6c0d9;border-radius:22px;background:rgba(166,192,217,.08);break-inside:avoid">
+  
+  <h2 style="margin:0 0 26px;color:#fff">Предзапись на личное сопровождение по блогу</h2>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="cta" href="https://www.instagram.com/lizanderfa/">Написать мне в Instagram</a><a class="cta" href="https://t.me/lizanderfa" style="background:transparent;color:#a6c0d9;border:1.5px solid #a6c0d9">Написать мне в Telegram</a></div>
+  <p style="margin-top:10px;font-size:14px;color:#cbb9a4">кликабельно — нажми на кнопку</p>
+  <p style="margin-top:16px">Отправь слово <b style="color:var(--blue)">«СОПРОВОЖДЕНИЕ»</b> в директ или в Telegram, и я вышлю тебе программу и стоимость работы</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Лиза · @lizanderfa</div></footer>
+
+</body></html>
